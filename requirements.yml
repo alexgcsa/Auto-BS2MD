@@ -1,4 +1,4 @@
-name: automl_biochem
+name: automl
 channels:
   - defaults
 dependencies:
